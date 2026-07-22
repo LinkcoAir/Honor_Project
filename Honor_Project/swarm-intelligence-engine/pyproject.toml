@@ -1,0 +1,13 @@
+[project]
+name = "swarm-intelligence-engine"
+version = "0.1.0"
+description = "面向超长程复杂任务的动态异构群体智能架构与深度协同推理技术"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
